@@ -215,11 +215,13 @@
       },
       {
         "field": "oct.tasks",
-        "order": 4
+        "order": 4,
+        "width": 80
       },
       {
         "field": "project",
-        "order": 5
+        "order": 5,
+        "width": 80
       },
       {
         "field": "due",
@@ -242,6 +244,6 @@
       "viewMode": "kanban"
     },
     "created": 1795595317952,
-    "modified": 1795712745091
+    "modified": 1795712751866
   }
 ]
