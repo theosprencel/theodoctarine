@@ -201,11 +201,13 @@
     "columns": [
       {
         "field": "oct.name",
-        "order": 0
+        "order": 0,
+        "width": 190
       },
       {
         "field": "oct.type",
-        "order": 1
+        "order": 1,
+        "width": 100
       },
       {
         "field": "oct.path",
@@ -240,6 +242,6 @@
       "viewMode": "kanban"
     },
     "created": 1795595317952,
-    "modified": 1795595741663
+    "modified": 1795712745091
   }
 ]
